@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Character encoding set to UTF-8 to support all characters -->
+  <meta charset="UTF-8">
+
+  <!-- Viewport settings for responsive design on all devices -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Page title shown in the browser tab -->
+  <title>Professional Contact Form</title>
+
+  <!-- Linking external CSS file for styling -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Favicon shown in browser tab  -->
+  <link rel="icon" href="image/Favicon.png" type="image/x-icon"> 
+</head>
+
+<body>
+
+  <!--  Contact Form Section Start  -->
+  <section id="contact">
+
+    <!-- Main heading of the form -->
+    <h2>Professional Contact Form </h2>
+
+    <!-- Contact Form Start -->
+    <form>
+
+      <!-- Grouping all form Section inside a bordered box -->
+      <fieldset>
+        <legend>Contact Us</legend>
+
+        <!--  Full Name Section  -->
+        <label>Name</label>
+        <input 
+          type="text" 
+          name="Uname" 
+          pattern="[A-Za-z ]{3,40}" 
+          placeholder="Enter Your Name" 
+          required
+        >
+
+        <!--  Email Section  -->
+        <label>Email</label>
+        <input 
+          type="email" 
+          name="Uemail" 
+          placeholder="Enter Your Email" 
+          required
+        >
+
+        <!--  Password Section  -->
+        <label>Password</label>
+        <input 
+          type="password" 
+          name="Upassword" 
+          placeholder="Enter Your Password" 
+          required
+        >
+
+        <!--  Phone Number Section  -->
+        <label>Phone</label>
+        <input 
+          type="tel" 
+          name="Uphone" 
+          pattern="[0-9]{11}" 
+          title="Enter a valid 11-digit phone number" 
+          placeholder="Enter Your Phone" 
+          required
+        >
+
+        <!--  Portfolio URL Section  -->
+        <label>Portfolio</label>
+        <input 
+          type="url" 
+          name="portfolio" 
+          placeholder="Add your portfolio URL" 
+          required
+        >
+
+        <!--  City Dropdown Menu Section -->
+        <label>City</label>
+        <select name="city" required>
+          <option value="">--- Select City ---</option>
+          <option value="ISLAMABAD">ISLAMABAD</option>
+          <option value="RAWALPINDI">RAWALPINDI</option>
+          <option value="ATTOCK">ATTOCK</option>
+          <option value="HARIPUR">HARIPUR</option>
+          <option value="ABBOTTABAD">ABBOTTABAD</option>
+          <option value="LAHORE">LAHORE</option>
+          <option value="KARACHI">KARACHI</option>
+          <option value="PESHAWAR">PESHAWAR</option>
+          <option value="QUETTA">QUETTA</option>
+        </select>
+
+        <!--  Course Dropdown Menu Section with Grouped Options  -->
+        <label>Course</label>
+        <select name="courseDropdown" required>
+          <optgroup label="Frontend">
+            <option value="HTML">HTML</option>
+            <option value="CSS">CSS</option>
+            <option value="JS">JavaScript</option>
+            <option value="React">React</option>
+          </optgroup>
+          <optgroup label="Backend">
+            <option value="PHP">PHP</option>
+            <option value="Node">Node</option>
+            <option value="MYSQL">MySQL</option>
+            <option value="Python">Python</option>
+          </optgroup>
+        </select>
+
+        <!--  Gender Selection Using Radio Buttons  -->
+        <label>Gender</label>
+        <input type="radio" value="Male" name="Gender" required> Male
+        <input type="radio" value="Female" name="Gender"> Female
+
+        <!--  Courses Interested In (Multiple Checkboxes)  -->
+        <label>Courses Interested In</label>
+        <input type="checkbox" name="course" value="HTML"> HTML
+        <input type="checkbox" name="course" value="CSS"> CSS
+        <input type="checkbox" name="course" value="Java"> Java
+        <input type="checkbox" name="course" value="JavaScript"> JavaScript
+
+        <!--  Upload Photo Section (Image File Only)  -->
+        <label>Photo</label>
+        <input type="file" name="Photo" accept="image/*" required>
+
+        <!-- Upload Resume Section (PDF or DOC format)  -->
+        <label>Resume</label>
+        <input type="file" name="Resume" accept=".pdf, .doc, .docx">
+
+        <!--  Message Box Section (Textarea)  -->
+        <label>Message</label>
+        <textarea 
+          name="message" 
+          placeholder="Your Message" 
+          rows="4" 
+          required
+        ></textarea>
+
+        <!-- ====== Submit Button ====== -->
+        <button type="submit">Send Message</button>
+      </fieldset>
+      <!-- End of Fieldset -->
+    </form>
+    <!-- Contact Form Ends -->
+  </section>
+  <!--  Contact Form Section Ends  -->
+
+  <!-- Footer Section  with Copyright -->
+  <footer>
+    © Copyright Muhammad Yasir 2025 - All Rights Reserved | Star Developer
+  </footer>
+
+</body>
+</html>
